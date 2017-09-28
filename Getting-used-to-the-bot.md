@@ -1,1 +1,1 @@
-The bot prefix is ```j!```
+> The bot prefix is ```j!```
