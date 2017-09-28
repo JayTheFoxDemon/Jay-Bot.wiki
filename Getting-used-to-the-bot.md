@@ -1,0 +1,1 @@
+The bot prefix is `j!`
